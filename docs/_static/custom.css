@@ -1,0 +1,3 @@
+#pst-primary-sidebar:has(.bd-docs-nav .bd-toc-item:empty) {
+  display: none;
+}
